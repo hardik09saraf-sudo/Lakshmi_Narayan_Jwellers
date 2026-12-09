@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakshminarayana Jewellers | Fine Gold, Diamond & Heritage Jewellery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Live Gold Rate & Trust Strip -->
+  <div class="top-ticker">
+    <div class="container ticker-inner">
+      <div class="rate-display">
+        <span class="dot-live"></span>
+        <span>Today's 22K (916) Gold Rate: <strong id="displayRate22k">₹7,480 / gm</strong></span>
+        <span class="divider">|</span>
+        <span>24K (999): <strong id="displayRate24k">₹8,160 / gm</strong></span>
+      </div>
+      <div class="top-links">
+        <span>BIS 916 Hallmarked</span>
+        <span class="divider">|</span>
+        <span>GIA &amp; IGI Certified</span>
+        <span class="divider">|</span>
+        <a href="#book-appointment">Book Store Visit</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrapper">
+      <a href="#" class="brand-logo">
+        <span class="brand-main" id="brandNameDisplay">LAKSHMINARAYANA</span>
+        <span class="brand-sub" id="brandSubDisplay">JEWELLERS &bull; EST. 1984</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#collections">Collections</a>
+        <a href="#catalogue">Shop Jewellery</a>
+        <a href="#founder">The Founder</a>
+        <a href="#bridal">Bridal Trousseau</a>
+        <a href="#book-appointment">Showroom</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search Jewellery" title="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <!-- Account / Login Status Button -->
+        <button class="account-pill-btn" id="accountTriggerBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span id="accountLabel">Login</span>
+        </button>
+
+        <!-- Owner Dashboard Quick Button -->
+        <button class="owner-panel-btn hidden" id="openOwnerDashboardBtn">
+          Manage Store
+        </button>
+
+        <!-- Delivery Staff Dashboard Quick Button -->
+        <button class="delivery-panel-btn hidden" id="openDeliveryDashboardBtn">
+          Delivery Desk
+        </button>
+
+        <button class="icon-btn cart-trigger" id="cartOpenBtn" aria-label="Shopping Bag" title="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-drawer" id="searchDrawer">
+      <div class="container search-inner">
+        <input type="text" id="searchInput" placeholder="Search for temple haram, diamond rings, bridal bangles..." />
+        <button id="searchClose" class="close-text">Close</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="eyebrow">HANDCRAFTED HERITAGE SINCE 1984</p>
+        <h1 id="heroTitleDisplay">Timeless Gold &amp; Heirloom Craftsmanship</h1>
+        <p class="hero-desc" id="heroDescDisplay">
+          From intricate Nakshi temple necklaces to solitaire diamond rings, every piece at Lakshminarayana Jewellers is hallmarked for purity and crafted by master karigars.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#catalogue" class="btn btn-primary">Explore Collection</a>
+          <a href="#bridal" class="btn btn-outline">Bridal Consultation</a>
+        </div>
+        <div class="hero-trust-metrics">
+          <div>
+            <strong>100% HUID</strong>
+            <span>BIS Hallmarked Gold</span>
+          </div>
+          <div>
+            <strong>Zero Deduction</strong>
+            <span>Old Gold Exchange</span>
+          </div>
+          <div>
+            <strong>Insured</strong>
+            <span>Verified Delivery</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img id="heroImgDisplay" src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85" alt="Handcrafted 22K Gold Necklace by Lakshminarayana Jewellers" />
+          <div class="hero-caption-card">
+            <span class="tag">Signature Piece</span>
+            <h4 id="heroCaptionTitle">Kaveri Nakshi Kasu Haram</h4>
+            <p id="heroCaptionSub">22K Hallmarked Gold &bull; 48.50 gms</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curated Categories -->
+  <section class="section-padding categories-section" id="collections">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">CURATED FOR EVERY MILESTONE</span>
+        <h2>Shop by Category</h2>
+      </div>
+
+      <div class="category-grid">
+        <div class="category-card" data-filter="Necklaces">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80" alt="Gold Necklaces & Harams" />
+          </div>
+          <div class="cat-info">
+            <h3>Necklaces &amp; Harams</h3>
+            <span>View Collection &rarr;</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-filter="Rings">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80" alt="Diamond & Gold Rings" />
+          </div>
+          <div class="cat-info">
+            <h3>Diamond &amp; Gold Rings</h3>
+            <span>View Collection &rarr;</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-filter="Bangles">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80" alt="Traditional Bangles & Kadas" />
+          </div>
+          <div class="cat-info">
+            <h3>Bangles &amp; Kadas</h3>
+            <span>View Collection &rarr;</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-filter="Earrings">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=700&q=80" alt="Jhumkas & Stud Earrings" />
+          </div>
+          <div class="cat-info">
+            <h3>Jhumkas &amp; Studs</h3>
+            <span>View Collection &rarr;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Jewellery Catalogue -->
+  <section class="section-padding catalogue-section" id="catalogue">
+    <div class="container">
+      <div class="catalogue-top">
+        <div>
+          <span class="section-kicker">FINE JEWELLERY CATALOGUE</span>
+          <h2>Signature Creations</h2>
+        </div>
+
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-btn active" data-category="All">All Pieces</button>
+          <button class="filter-btn" data-category="Necklaces">Necklaces</button>
+          <button class="filter-btn" data-category="Rings">Rings</button>
+          <button class="filter-btn" data-category="Bangles">Bangles</button>
+          <button class="filter-btn" data-category="Earrings">Earrings</button>
+        </div>
+      </div>
+
+      <!-- Product Grid Populated via JS -->
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- Meet the Founder & Owner: Lakshmi Narayan -->
+  <section class="section-padding founder-section" id="founder">
+    <div class="container founder-grid">
+      <div class="founder-portrait-wrap">
+        <img id="founderImgDisplay" src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?auto=format&fit=crop&w=850&q=85" alt="Lakshmi Narayan - Founder & Master Jeweller" />
+        <div class="founder-badge-card">
+          <strong>Lakshmi Narayan</strong>
+          <span>Founder &amp; Master Jeweller &bull; Since 1984</span>
+        </div>
+      </div>
+
+      <div class="founder-story">
+        <span class="section-kicker">THE VISIONARY BEHIND THE CRAFT</span>
+        <h2 id="founderHeadingDisplay">A Legacy Built on Purity &amp; Personal Trust</h2>
+        <p id="founderBio1">
+          In 1984, <strong>Lakshmi Narayan</strong> established Lakshminarayana Jewellers with a simple promise: every customer who walks through our doors should receive exact gold purity, honest making charges, and craftsmanship worthy of a family heirloom.
+        </p>
+        <p id="founderBio2">
+          Over four decades later, he continues to personally inspect bespoke bridal pieces and supervise our insured doorstep delivery team, ensuring every ornament reaches your family safely.
+        </p>
+        <div class="signature-block">
+          <p class="founder-quote" id="founderQuoteDisplay">“When a family buys gold for a wedding or a milestone, they place their hard-earned trust in our hands. Protecting that trust is my life's work.”</p>
+          <span class="founder-name">— Lakshmi Narayan, Proprietor</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bridal Editorial Split Banner -->
+  <section class="bridal-banner" id="bridal">
+    <div class="container bridal-grid">
+      <div class="bridal-image">
+        <img src="https://images.unsplash.com/photo-1601121141797-c7d2447a1ff1?auto=format&fit=crop&w=950&q=85" alt="Lakshminarayana Bridal Trousseau" />
+      </div>
+      <div class="bridal-copy">
+        <span class="section-kicker light">THE VIVAAH EDIT</span>
+        <h2>Bespoke Bridal Trousseau</h2>
+        <p>
+          Planning a wedding is a cherished family journey. Sit privately with Lakshmi Narayan and our senior jewellery designers to customize antique temple chokers, vaddanams, and diamond sets tailored to your bridal attire.
+        </p>
+        <ul class="bridal-points">
+          <li>Transparent gold weight &amp; stone carat breakup on every estimate</li>
+          <li>Advance gold rate lock-in facility for upcoming weddings</li>
+          <li>OTP-verified insured delivery by our trusted staff</li>
+        </ul>
+        <a href="#book-appointment" class="btn btn-gold">Schedule Private Viewing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment & Showroom Section -->
+  <section class="section-padding appointment-section" id="book-appointment">
+    <div class="container appointment-box">
+      <div class="appointment-info">
+        <span class="section-kicker">VISIT OUR FLAGSHIP SHOWROOM</span>
+        <h2>Experience Our Collection in Person</h2>
+        <p>Prefer examining pieces in natural light or discussing a custom order? Reserve a dedicated consultation slot at our showroom or via live video call.</p>
+        <div class="store-details">
+          <p><strong>Flagship Showroom:</strong><br><span id="storeAddressDisplay">No. 42, Heritage Bazaar Main Road, Jewellery Quarter</span></p>
+          <p><strong>Showroom Hours:</strong><br>Monday – Sunday: 10:30 AM to 8:30 PM</p>
+          <p><strong>Direct Concierge:</strong><br><span id="storePhoneDisplay">+91 98450 19840</span> &bull; care@lakshminarayanajewellers.in</p>
+        </div>
+      </div>
+
+      <form class="appointment-form" id="appointmentForm">
+        <h3>Book a Consultation</h3>
+        <div class="form-group">
+          <label for="custName">Full Name</label>
+          <input type="text" id="custName" required placeholder="e.g., Ananya Sharma" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="custPhone">Phone Number</label>
+            <input type="tel" id="custPhone" required placeholder="+91 98XXX XXXXX" />
+          </div>
+          <div class="form-group">
+            <label for="visitType">Consultation Type</label>
+            <select id="visitType">
+              <option value="In-Store Visit">In-Store Showroom Visit</option>
+              <option value="Live Video Call">Live Video Shopping</option>
+              <option value="Bridal Customization">Bridal Trousseau Planning</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="visitDate">Preferred Date</label>
+          <input type="date" id="visitDate" required />
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Confirm Appointment</button>
+        <p class="form-feedback" id="appointmentFeedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-main light">LAKSHMINARAYANA</span>
+        <span class="brand-sub light">JEWELLERS &bull; EST. 1984</span>
+        <p>Founded by Lakshmi Narayan. Crafting hallmarked gold, diamond, and antique temple jewellery with transparency and devotion.</p>
+      </div>
+
+      <div>
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#catalogue">Temple Jewellery</a></li>
+          <li><a href="#catalogue">Diamond Solitaires</a></li>
+          <li><a href="#catalogue">Daily Wear 18K &amp; 22K</a></li>
+          <li><a href="#bridal">Bridal Harams</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Staff &amp; Management</h4>
+        <ul>
+          <li><a href="#founder">About Lakshmi Narayan</a></li>
+          <li><a href="#" id="footerOwnerLoginLink">Owner Portal (Lakshmi Narayan)</a></li>
+          <li><a href="#" id="footerDeliveryLoginLink">Delivery Team Login</a></li>
+          <li><a href="#book-appointment">Showroom Visit</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Certifications</h4>
+        <p class="cert-note">BIS 916 Hallmarked &bull; IGI Certified Diamonds &bull; GIA Solitaires &bull; Member of All India Gem &amp; Jewellery Domestic Council</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Lakshminarayana Jewellers. All Rights Reserved.</p>
+      <p>Prices shown include GST &amp; current 22K/18K gold rates.</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL 1: 3-ROLE AUTHENTICATION (CUSTOMER / OWNER / DELIVERY STAFF)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="authModal">
+    <div class="modal-card auth-card">
+      <button class="modal-close" id="authModalClose">&times;</button>
+      <div class="auth-body">
+        <span class="section-kicker">LAKSHMINARAYANA PORTAL</span>
+        <h3 id="authTitle">Sign In to Your Account</h3>
+
+        <!-- 3-Role Switcher Tabs -->
+        <div class="auth-tabs three-cols">
+          <button type="button" class="auth-tab active" data-role="customer">Customer</button>
+          <button type="button" class="auth-tab" data-role="owner">Owner</button>
+          <button type="button" class="auth-tab" data-role="delivery">Delivery Staff</button>
+        </div>
+
+        <!-- 1. Customer Login / Sign Up Form -->
+        <form id="customerAuthForm">
+          <div class="form-group">
+            <label for="custLoginName">Your Full Name</label>
+            <input type="text" id="custLoginName" required placeholder="Enter your name" />
+          </div>
+          <div class="form-group">
+            <label for="custLoginEmail">Email or Mobile Number</label>
+            <input type="text" id="custLoginEmail" required placeholder="e.g., priya@example.com or 9876543210" />
+          </div>
+          <div class="form-group">
+            <label for="custLoginPass">Password</label>
+            <input type="password" id="custLoginPass" required placeholder="Enter password" />
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Continue as Customer</button>
+          <p class="auth-hint">Customers can place insured orders, get a Delivery OTP, and track live delivery status.</p>
+        </form>
+
+        <!-- 2. Owner Login Form (Lakshmi Narayan) -->
+        <form id="ownerAuthForm" class="hidden">
+          <div class="owner-notice">
+            <strong>Proprietor Access:</strong> Sign in as <em>Lakshmi Narayan</em> to manage jewellery items, update prices/photos, manage delivery agents, and audit all deliveries.
+          </div>
+          <div class="form-group">
+            <label for="ownerUsername">Owner ID</label>
+            <input type="text" id="ownerUsername" value="lakshminarayan" required />
+          </div>
+          <div class="form-group">
+            <label for="ownerPassword">Owner Password</label>
+            <input type="password" id="ownerPassword" value="admin1984" required />
+          </div>
+          <p class="demo-cred-box">Default Owner ID: <code>lakshminarayan</code> &bull; Password: <code>admin1984</code></p>
+          <button type="submit" class="btn btn-primary full-width">Login as Owner</button>
+          <p class="form-error" id="ownerLoginError"></p>
+        </form>
+
+        <!-- 3. Delivery Staff Login Form -->
+        <form id="deliveryAuthForm" class="hidden">
+          <div class="owner-notice delivery-tone">
+            <strong>Authorized Delivery Executive:</strong> Sign in with your staff ID to view assigned jewellery parcels, update dispatch status, and verify customer Delivery OTP.
+          </div>
+          <div class="form-group">
+            <label for="deliveryStaffId">Delivery Staff ID</label>
+            <input type="text" id="deliveryStaffId" value="DEL-01" required placeholder="e.g., DEL-01" />
+          </div>
+          <div class="form-group">
+            <label for="deliveryStaffPin">Staff PIN</label>
+            <input type="password" id="deliveryStaffPin" value="1234" required placeholder="Enter 4-digit PIN" />
+          </div>
+          <p class="demo-cred-box">Default Staff: <code>DEL-01</code> (Ramesh Kumar) &bull; PIN: <code>1234</code></p>
+          <button type="submit" class="btn btn-primary full-width">Login to Delivery Desk</button>
+          <p class="form-error" id="deliveryLoginError"></p>
+        </form>
+
+        <!-- Logged-in Account Overview -->
+        <div id="loggedInProfileBox" class="hidden">
+          <div class="profile-summary">
+            <h4 id="profileGreeting">Welcome back!</h4>
+            <p id="profileRoleDesc"></p>
+          </div>
+          <div id="customerOrdersSection" class="customer-orders-list"></div>
+          <div class="profile-actions">
+            <button type="button" class="btn btn-primary hidden" id="profileOpenOwnerBtn">Open Owner Store Editor</button>
+            <button type="button" class="btn btn-primary hidden" id="profileOpenDeliveryBtn">Open Delivery Desk</button>
+            <button type="button" class="btn btn-outline full-width" id="logoutBtn">Sign Out</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: OWNER STUDIO DASHBOARD (LAKSHMI NARAYAN)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="ownerDashboardModal">
+    <div class="modal-card dashboard-card">
+      <div class="dashboard-header">
+        <div>
+          <span class="section-kicker">PROPRIETOR CONTROL PANEL</span>
+          <h3>Lakshmi Narayan — Store, Staff &amp; Delivery Audit</h3>
+        </div>
+        <button class="modal-close static" id="dashboardClose">&times;</button>
+      </div>
+
+      <div class="dashboard-tabs">
+        <button class="dash-tab active" data-tab="tabProducts">Jewellery Catalogue</button>
+        <button class="dash-tab" data-tab="tabOrders">Orders &amp; Delivery Logs (<span id="dashOrderCount">0</span>)</button>
+        <button class="dash-tab" data-tab="tabStaff">Delivery Staff Accounts</button>
+        <button class="dash-tab" data-tab="tabSiteContent">Storefront &amp; Gold Rates</button>
+      </div>
+
+      <!-- TAB 1: MANAGE PRODUCTS -->
+      <div class="dash-pane" id="tabProducts">
+        <div class="dash-split">
+          <form class="dash-form" id="productEditorForm">
+            <h4 id="editorFormHeading">Add New Jewellery Piece</h4>
+            <input type="hidden" id="editProductId" />
+
+            <div class="form-group">
+              <label>Ornament Name</label>
+              <input type="text" id="prodName" required placeholder="e.g., Kaveri Nakshi Haram" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Category</label>
+                <select id="prodCategory">
+                  <option value="Necklaces">Necklaces</option>
+                  <option value="Rings">Rings</option>
+                  <option value="Bangles">Bangles</option>
+                  <option value="Earrings">Earrings</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Purity / Hallmark</label>
+                <input type="text" id="prodPurity" required placeholder="e.g., 22K BIS 916" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Net Weight (gms)</label>
+                <input type="number" step="0.01" id="prodWeight" required placeholder="e.g., 24.5" />
+              </div>
+              <div class="form-group">
+                <label>Final Price (₹)</label>
+                <input type="number" id="prodPrice" required placeholder="e.g., 215000" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Product Image (Upload from Device OR Paste URL)</label>
+              <input type="file" id="prodImageFile" accept="image/*" class="file-input" />
+              <input type="text" id="prodImageUrl" placeholder="Or paste image URL (https://...)" />
+            </div>
+
+            <div class="form-group">
+              <label>Description</label>
+              <textarea id="prodDesc" rows="2" required placeholder="Craftsmanship details, stones used..."></textarea>
+            </div>
+
+            <div class="dash-form-btns">
+              <button type="submit" class="btn btn-primary" id="saveProductBtn">Save Jewellery Item</button>
+              <button type="button" class="btn btn-outline hidden" id="cancelEditBtn">Cancel Edit</button>
+            </div>
+          </form>
+
+          <div class="dash-list-wrap">
+            <h4>Current Store Catalogue</h4>
+            <div class="dash-product-list" id="dashProductList"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: ORDERS & COMPLETE DELIVERY AUDIT LOG -->
+      <div class="dash-pane hidden" id="tabOrders">
+        <div class="section-sub-bar">
+          <h4>All Orders &amp; Delivery Audit Trail</h4>
+          <p style="font-size:0.84rem; color:#5E564E;">Assign a delivery executive and see exact timestamps of who delivered each parcel and when.</p>
+        </div>
+        <div id="dashOrdersList" class="dash-orders-list"></div>
+      </div>
+
+      <!-- TAB 3: MANAGE DELIVERY STAFF -->
+      <div class="dash-pane hidden" id="tabStaff">
+        <div class="dash-split">
+          <form class="dash-form" id="addStaffForm">
+            <h4>Create Delivery Staff Account</h4>
+            <div class="form-group">
+              <label>Staff Full Name</label>
+              <input type="text" id="newStaffName" required placeholder="e.g., Suresh Verma" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Staff Login ID</label>
+                <input type="text" id="newStaffId" required placeholder="e.g., DEL-02" />
+              </div>
+              <div class="form-group">
+                <label>Login PIN</label>
+                <input type="text" id="newStaffPin" required placeholder="e.g., 5678" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Mobile Number</label>
+              <input type="tel" id="newStaffPhone" required placeholder="+91 98XXX XXXXX" />
+            </div>
+            <button type="submit" class="btn btn-primary">Add Delivery Executive</button>
+          </form>
+
+          <div class="dash-list-wrap">
+            <h4>Authorized Delivery Team</h4>
+            <div id="staffListContainer" class="dash-product-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: EDIT STOREFRONT & GOLD RATES -->
+      <div class="dash-pane hidden" id="tabSiteContent">
+        <form class="site-settings-form" id="siteSettingsForm">
+          <div class="settings-grid">
+            <div>
+              <h4>Live Gold Rates &amp; Showroom Info</h4>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>22K Gold Rate (₹ / gm)</label>
+                  <input type="number" id="setRate22k" required />
+                </div>
+                <div class="form-group">
+                  <label>24K Gold Rate (₹ / gm)</label>
+                  <input type="number" id="setRate24k" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Showroom Address</label>
+                <input type="text" id="setAddress" required />
+              </div>
+              <div class="form-group">
+                <label>Concierge Phone</label>
+                <input type="text" id="setPhone" required />
+              </div>
+            </div>
+
+            <div>
+              <h4>Hero &amp; Founder Section Photos/Text</h4>
+              <div class="form-group">
+                <label>Hero Banner Headline</label>
+                <input type="text" id="setHeroTitle" required />
+              </div>
+              <div class="form-group">
+                <label>Hero Banner Image (Upload or URL)</label>
+                <input type="file" id="setHeroFile" accept="image/*" class="file-input" />
+                <input type="text" id="setHeroImg" required />
+              </div>
+              <div class="form-group">
+                <label>Owner Photo — Lakshmi Narayan (Upload or URL)</label>
+                <input type="file" id="setFounderFile" accept="image/*" class="file-input" />
+                <input type="text" id="setFounderImg" required />
+              </div>
+              <div class="form-group">
+                <label>Owner Quote</label>
+                <input type="text" id="setFounderQuote" required />
+              </div>
+            </div>
+          </div>
+          <div class="settings-footer-bar">
+            <button type="submit" class="btn btn-primary">Publish Storefront Changes</button>
+            <button type="button" class="btn btn-outline" id="resetStoreDefaultsBtn">Reset to Default</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 3: DELIVERY EXECUTIVE DESK (FOR DELIVERY STAFF)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="deliveryDashboardModal">
+    <div class="modal-card dashboard-card">
+      <div class="dashboard-header">
+        <div>
+          <span class="section-kicker">INSURED LOGISTICS &amp; HANDOVER</span>
+          <h3 id="deliveryDeskHeading">Delivery Executive Desk</h3>
+        </div>
+        <button class="modal-close static" id="deliveryDashboardClose">&times;</button>
+      </div>
+
+      <div class="dash-pane">
+        <div class="delivery-stats-bar" id="deliveryStatsBar"></div>
+        <div id="deliveryOrdersContainer" class="dash-orders-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 4: PRODUCT QUICK-VIEW & PRICE BREAKUP
+       ===================================================================== -->
+  <div class="modal-backdrop" id="productModal">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 5: CUSTOMER CHECKOUT / PLACE ORDER MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal-card checkout-card">
+      <button class="modal-close" id="checkoutModalClose">&times;</button>
+      <div class="checkout-body">
+        <span class="section-kicker">INSURED DOORSTEP DELIVERY</span>
+        <h3>Complete Your Order</h3>
+        <div id="checkoutSummaryBox" class="checkout-summary-box"></div>
+
+        <form id="placeOrderForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Recipient Name</label>
+              <input type="text" id="orderCustName" required />
+            </div>
+            <div class="form-group">
+              <label>Mobile Number</label>
+              <input type="tel" id="orderCustPhone" required placeholder="+91 98XXX XXXXX" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Delivery Address (with PIN Code)</label>
+            <textarea id="orderCustAddress" rows="2" required placeholder="House/Flat No., Street, City, State - PIN"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Payment Preference</label>
+            <select id="orderPaymentMethod">
+              <option value="Insured Pay on Delivery">Insured Pay on Delivery</option>
+              <option value="UPI / NetBanking Transfer">UPI / Bank Transfer (NEFT/RTGS)</option>
+              <option value="Reserve & Pay at Showroom">Reserve Online &amp; Pay at Showroom</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Confirm &amp; Place Order</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-out Shopping Bag Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Jewellery Bag</h3>
+      <button id="cartCloseBtn" class="modal-close static">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItemsContainer"></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary-row">
+        <span>Estimated Total (Incl. GST)</span>
+        <strong id="cartTotalAmount">₹0</strong>
+      </div>
+      <p class="cart-note">Includes OTP-verified insured delivery &amp; BIS Hallmark certificate.</p>
+      <button class="btn btn-primary full-width" id="checkoutBtn">Proceed to Place Order</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastMsg"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
