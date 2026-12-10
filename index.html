@@ -6,7 +6,7 @@
   <title>Lakshminarayana Jewellers | Fine Gold, Diamond & Heritage Jewellery</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -110,7 +110,7 @@
         </p>
         <div class="hero-cta-group">
           <a href="#catalogue" class="btn btn-primary">Explore Collection</a>
-          <a href="#bridal" class="btn btn-outline">Bridal Consultation</a>
+          <a href="#book-appointment" class="btn btn-outline">Bridal Consultation</a>
         </div>
         <div class="hero-trust-metrics">
           <div>
@@ -259,7 +259,7 @@
         <ul class="bridal-points">
           <li>Transparent gold weight &amp; stone carat breakup on every estimate</li>
           <li>Advance gold rate lock-in facility for upcoming weddings</li>
-          <li>OTP-verified insured delivery by our trusted staff</li>
+          <li>OTP-verified insured delivery by our trusted store staff</li>
         </ul>
         <a href="#book-appointment" class="btn btn-gold">Schedule Private Viewing</a>
       </div>
@@ -347,7 +347,7 @@
 
     <div class="container footer-bottom">
       <p>&copy; 2026 Lakshminarayana Jewellers. All Rights Reserved.</p>
-      <p>Prices shown include GST &amp; current 22K/18K gold rates.</p>
+      <p>Every ornament is hallmarked and insured until delivered to your hands.</p>
     </div>
   </footer>
 
@@ -358,7 +358,7 @@
     <div class="modal-card auth-card">
       <button class="modal-close" id="authModalClose">&times;</button>
       <div class="auth-body">
-        <span class="section-kicker">LAKSHMINARAYANA PORTAL</span>
+        <span class="section-kicker">LAKSHMINARAYANA ACCOUNT PORTAL</span>
         <h3 id="authTitle">Sign In to Your Account</h3>
 
         <!-- 3-Role Switcher Tabs -->
@@ -368,38 +368,37 @@
           <button type="button" class="auth-tab" data-role="delivery">Delivery Staff</button>
         </div>
 
-        <!-- 1. Customer Login / Sign Up Form -->
+        <!-- 1. Customer Login / Register Form -->
         <form id="customerAuthForm">
           <div class="form-group">
-            <label for="custLoginName">Your Full Name</label>
-            <input type="text" id="custLoginName" required placeholder="Enter your name" />
+            <label for="custLoginName">Full Name</label>
+            <input type="text" id="custLoginName" required placeholder="e.g., Priya Nair" />
           </div>
           <div class="form-group">
-            <label for="custLoginEmail">Email or Mobile Number</label>
-            <input type="text" id="custLoginEmail" required placeholder="e.g., priya@example.com or 9876543210" />
+            <label for="custLoginEmail">Email Address</label>
+            <input type="email" id="custLoginEmail" required placeholder="e.g., priya@gmail.com" />
           </div>
           <div class="form-group">
             <label for="custLoginPass">Password</label>
-            <input type="password" id="custLoginPass" required placeholder="Enter password" />
+            <input type="password" id="custLoginPass" required minlength="6" placeholder="Min 6 characters" />
           </div>
           <button type="submit" class="btn btn-primary full-width">Continue as Customer</button>
-          <p class="auth-hint">Customers can place insured orders, get a Delivery OTP, and track live delivery status.</p>
+          <p class="auth-hint">New customers are registered automatically to track orders &amp; view Delivery OTPs.</p>
         </form>
 
         <!-- 2. Owner Login Form (Lakshmi Narayan) -->
         <form id="ownerAuthForm" class="hidden">
           <div class="owner-notice">
-            <strong>Proprietor Access:</strong> Sign in as <em>Lakshmi Narayan</em> to manage jewellery items, update prices/photos, manage delivery agents, and audit all deliveries.
+            <strong>Proprietor Access:</strong> Exclusively for owner <em>Lakshmi Narayan</em> to manage products, pricing, and track every delivery.
           </div>
           <div class="form-group">
-            <label for="ownerUsername">Owner ID</label>
-            <input type="text" id="ownerUsername" value="lakshminarayan" required />
+            <label for="ownerUsername">Owner Email</label>
+            <input type="email" id="ownerUsername" value="lakshminarayan@gmail.com" required />
           </div>
           <div class="form-group">
             <label for="ownerPassword">Owner Password</label>
-            <input type="password" id="ownerPassword" value="admin1984" required />
+            <input type="password" id="ownerPassword" placeholder="Enter your Firebase password" required />
           </div>
-          <p class="demo-cred-box">Default Owner ID: <code>lakshminarayan</code> &bull; Password: <code>admin1984</code></p>
           <button type="submit" class="btn btn-primary full-width">Login as Owner</button>
           <p class="form-error" id="ownerLoginError"></p>
         </form>
@@ -407,17 +406,16 @@
         <!-- 3. Delivery Staff Login Form -->
         <form id="deliveryAuthForm" class="hidden">
           <div class="owner-notice delivery-tone">
-            <strong>Authorized Delivery Executive:</strong> Sign in with your staff ID to view assigned jewellery parcels, update dispatch status, and verify customer Delivery OTP.
+            <strong>Delivery Executive Portal:</strong> Sign in with your registered staff email and password to view assigned parcels and verify customer Delivery OTPs.
           </div>
           <div class="form-group">
-            <label for="deliveryStaffId">Delivery Staff ID</label>
-            <input type="text" id="deliveryStaffId" value="DEL-01" required placeholder="e.g., DEL-01" />
+            <label for="deliveryStaffId">Delivery Staff Email</label>
+            <input type="email" id="deliveryStaffId" placeholder="e.g., delivery1@gmail.com" required />
           </div>
           <div class="form-group">
-            <label for="deliveryStaffPin">Staff PIN</label>
-            <input type="password" id="deliveryStaffPin" value="1234" required placeholder="Enter 4-digit PIN" />
+            <label for="deliveryStaffPin">Staff Password</label>
+            <input type="password" id="deliveryStaffPin" placeholder="Enter staff password" required />
           </div>
-          <p class="demo-cred-box">Default Staff: <code>DEL-01</code> (Ramesh Kumar) &bull; PIN: <code>1234</code></p>
           <button type="submit" class="btn btn-primary full-width">Login to Delivery Desk</button>
           <p class="form-error" id="deliveryLoginError"></p>
         </form>
@@ -499,7 +497,7 @@
             </div>
 
             <div class="form-group">
-              <label>Product Image (Upload from Device OR Paste URL)</label>
+              <label>Product Image (Upload Photo OR Paste Image URL)</label>
               <input type="file" id="prodImageFile" accept="image/*" class="file-input" />
               <input type="text" id="prodImageUrl" placeholder="Or paste image URL (https://...)" />
             </div>
@@ -516,13 +514,13 @@
           </form>
 
           <div class="dash-list-wrap">
-            <h4>Current Store Catalogue</h4>
+            <h4>Live Storefront Catalogue</h4>
             <div class="dash-product-list" id="dashProductList"></div>
           </div>
         </div>
       </div>
 
-      <!-- TAB 2: ORDERS & COMPLETE DELIVERY AUDIT LOG -->
+      <!-- TAB 2: ORDERS & COMPLETE DELIVERY AUDIT -->
       <div class="dash-pane hidden" id="tabOrders">
         <div class="section-sub-bar">
           <h4>All Orders &amp; Delivery Audit Trail</h4>
@@ -531,30 +529,33 @@
         <div id="dashOrdersList" class="dash-orders-list"></div>
       </div>
 
-      <!-- TAB 3: MANAGE DELIVERY STAFF -->
+      <!-- TAB 3: MANAGE DELIVERY STAFF ACCOUNTS -->
       <div class="dash-pane hidden" id="tabStaff">
         <div class="dash-split">
           <form class="dash-form" id="addStaffForm">
-            <h4>Create Delivery Staff Account</h4>
+            <h4>Authorize Delivery Staff Account</h4>
+            <p style="font-size:0.82rem; color:#5E564E; margin-bottom:12px;">
+              Enter the delivery executive's Badge ID and the exact email address created for them in Firebase Authentication.
+            </p>
             <div class="form-group">
               <label>Staff Full Name</label>
-              <input type="text" id="newStaffName" required placeholder="e.g., Suresh Verma" />
+              <input type="text" id="newStaffName" required placeholder="e.g., Ramesh Kumar" />
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label>Staff Login ID</label>
-                <input type="text" id="newStaffId" required placeholder="e.g., DEL-02" />
+                <label>Staff Badge ID</label>
+                <input type="text" id="newStaffId" required placeholder="e.g., DEL-01" />
               </div>
               <div class="form-group">
-                <label>Login PIN</label>
-                <input type="text" id="newStaffPin" required placeholder="e.g., 5678" />
+                <label>Staff Login Email (Firebase)</label>
+                <input type="email" id="newStaffPin" required placeholder="e.g., delivery1@gmail.com" />
               </div>
             </div>
             <div class="form-group">
               <label>Mobile Number</label>
               <input type="tel" id="newStaffPhone" required placeholder="+91 98XXX XXXXX" />
             </div>
-            <button type="submit" class="btn btn-primary">Add Delivery Executive</button>
+            <button type="submit" class="btn btn-primary">Authorize Delivery Executive</button>
           </form>
 
           <div class="dash-list-wrap">
@@ -614,7 +615,6 @@
           </div>
           <div class="settings-footer-bar">
             <button type="submit" class="btn btn-primary">Publish Storefront Changes</button>
-            <button type="button" class="btn btn-outline" id="resetStoreDefaultsBtn">Reset to Default</button>
           </div>
         </form>
       </div>
@@ -622,7 +622,7 @@
   </div>
 
   <!-- =====================================================================
-       MODAL 3: DELIVERY EXECUTIVE DESK (FOR DELIVERY STAFF)
+       MODAL 3: DELIVERY EXECUTIVE DESK
        ===================================================================== -->
   <div class="modal-backdrop" id="deliveryDashboardModal">
     <div class="modal-card dashboard-card">
@@ -634,7 +634,7 @@
         <button class="modal-close static" id="deliveryDashboardClose">&times;</button>
       </div>
 
-      <div class="dash-pane">
+      <div class="dash-pane" id="deliveryDeskBody">
         <div class="delivery-stats-bar" id="deliveryStatsBar"></div>
         <div id="deliveryOrdersContainer" class="dash-orders-list"></div>
       </div>
@@ -704,7 +704,7 @@
         <span>Estimated Total (Incl. GST)</span>
         <strong id="cartTotalAmount">₹0</strong>
       </div>
-      <p class="cart-note">Includes OTP-verified insured delivery &amp; BIS Hallmark certificate.</p>
+      <p class="cart-note">Includes OTP-verified insured delivery &amp; BIS hallmark certificate.</p>
       <button class="btn btn-primary full-width" id="checkoutBtn">Proceed to Place Order</button>
     </div>
   </aside>
@@ -713,6 +713,6 @@
   <div class="toast" id="toastMsg"></div>
 
   <script src="js/products.js"></script>
-  <script src="js/app.js"></script>
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>
